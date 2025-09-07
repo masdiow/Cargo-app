@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trucking Cargo Kalkulator</title>
+  <style>
+    body { font-family: Arial; background: #f5f5f5; padding: 100px; }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    h2 { text-align: center; color: #333; }
+    .result { background: #eafaea; padding: 15px; margin-top: 15px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Cek Tarif</h2>
+    <label>Kota Asal</label>
+    <input type="text" id="asal" placeholder="Contoh: Jakarta">
+
+    <label>Kota Tujuan</label>
+    <input type="text" id="tujuan" placeholder="Contoh: Surabaya">
+
+    <label>Panjang Barang (meter)</label>
+    <input type="number" id="panjang" step="0.01">
+
+    <label>Lebar Barang (meter)</label>
+    <input type="number" id="lebar" step="0.01">
+
+    <label>Tinggi Barang (meter)</label>
+    <input type="number" id="tinggi" step="0.01">
+
+    <label>Berat Barang (kg)</label>
+    <input type="number" id="berat">
+
+    <button onclick="hitung()">Hitung</button>
+
+    <div class="result" id="hasil" style="display:none;"></div>
+  </div>
+
+  <script>
+    function hitung() {
+      const panjang = parseFloat(document.getElementById("panjang").value);
+      const lebar = parseFloat(document.getElementById("lebar").value);
+      const tinggi = parseFloat(document.getElementById("tinggi").value);
+      const berat = parseFloat(document.getElementById("berat").value);
+      const asal = document.getElementById("asal").value;
+      const tujuan = document.getElementById("tujuan").value;
+
+      const volume = panjang * lebar * tinggi;
+
+      // Logika sederhana: jenis truk berdasarkan volume dan berat
+      let truk = "CDE (Engkel)";
+      if (volume > 8 || berat > 2000) truk = "CDD (Double)";
+      if (volume > 15 || berat > 4000) truk = "Fuso";
+      if (volume > 30 || berat > 8000) truk = "Tronton";
+
+      // Estimasi harga per km (misal sederhana)
+      const estimasiHarga = 3000 * 500; // Anggap 500 km, Rp3.000/km
+
+      const hasil = `
+        <strong>Rute:</strong> ${asal} ➝ ${tujuan}<br>
+        <strong>Volume:</strong> ${volume.toFixed(2)} m³<br>
+        <strong>Rekomendasi Truk:</strong> ${truk}<br>
+        <strong>Estimasi Harga:</strong> Rp ${estimasiHarga.toLocaleString()}
+      `;
+      document.getElementById("hasil").innerHTML = hasil;
+      document.getElementById("hasil").style.display = "block";
+    }
+  </script>
+</body>
+</html>

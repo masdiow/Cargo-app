@@ -1,0 +1,5 @@
+com\example\cargo\CargoAppApplication.class
+com\example\cargo\CargoRepository.class
+com\example\cargo\CargoController.class
+com\example\cargo\CargoOrder.class
+com\example\cargo\CargoService.class

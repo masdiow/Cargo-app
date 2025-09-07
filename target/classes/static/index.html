@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF‑8">
+  <meta name="viewport" content="width=device‑width, initial‑scale=1">
+  <title>Trucking Cargo - Kubikasi Style</title>
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; }
+    .hero { background: #a00; color: white; padding: 100px 0; text-align: center; }
+    .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+    .truck-cards img { max-height:150px; object-fit:contain; }
+  </style>
+</head>
+<body>
+
+<!-- Navigasi -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand text-danger fw-bold" href="#">SolusiTruckingCargo</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse"
+            data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cek">Cek Tarif</a></li>
+        <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+        <li class="nav-item"><a class="nav-link btn btn-danger text-white ms-2"
+                                href="#cek">Dapatkan Penawaran</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div style="
+   background-image: url('images/background.png'); 
+  background-size: cover; 
+  background-position: center;
+  height: 100vh; 
+  color: white; 
+  text-align: center; 
+  padding: 100px 20px;">
+  
+  
+  <h1>Solusi Sewa Truk Cargo Terintegrasi</h1>
+  <p>Efisien. Transparan. Terjangkau.</p>
+  <button onclick="window.location.href='pages/cek-tarif.html'"style="
+    background-color: white; 
+    color: black; 
+    padding: 10px 20px; 
+    border-radius: 10px; 
+    border: none; 
+    font-size: 16px;">Cek Tarif Pengiriman</button>
+</div>
+
+</section>
+
+<!-- Layanan -->
+<section class="py-5" id="layanan">
+  <div class="container text-center">
+    <h2>Layanan Kami</h2>
+    <p>Kami gunakan teknologi TMS dan armada truk modern untuk kebutuhan pengiriman Anda</p>
+  </div>
+</section>
+
+<!-- Armada -->
+<!-- Panah kiri -->
+<button onclick="scrollLeft()" style="font-size:24px;">&#8592;</button>
+
+<!-- Kontainer scroll -->
+<div id="scroll-container" style="overflow-x:auto; white-space:nowrap; width:90%; display:inline-block; border:1px solid #ccc; padding: 10px;">
+  
+  <!-- Item 1 -->
+  <div style="display:inline-block; text-align:center; width:300px; margin-right:20px;">
+    <img src="images/cde.png" alt="CDE" style="width:100%; height:auto;"><br>
+    <strong>CDE</strong><br>
+    <small>125 - 250 kg</small>
+  </div>
+
+  <!-- Item 2 -->
+  <div style="display:inline-block; text-align:center; width:300px; margin-right:20px;">
+    <img src="images/cdd.png" alt="CDD" style="width:100%; height:auto;"><br>
+    <strong>CDD</strong><br>
+    <small>500 - 2.000 kg</small>
+  </div>
+
+  <!-- Item 3 -->
+  <div style="display:inline-block; text-align:center; width:300px; margin-right:20px;">
+    <img src="images/fuso.png" alt="Fuso" style="width:100%; height:auto;"><br>
+    <strong>Fuso</strong><br>
+    <small>2 - 8 ton</small>
+  </div>
+
+  <!-- Item 4 -->
+  <div style="display:inline-block; text-align:center; width:300px; margin-right:20px;">
+    <img src="images/tronton.png" alt="Tronton" style="width:100%; height:auto;"><br>
+    <strong>Tronton</strong><br>
+    <small>8 - 15 ton</small>
+  </div>
+
+  <!-- Item 5 -->
+  <div style="display:inline-block; text-align:center; width:300px; margin-right:20px;">
+    <img src="images/blindvan.png" alt="Tronton" style="width:100%; height:auto;"><br>
+    <strong>Blindvan</strong><br>
+    <small>10 - 200 KG</small>
+  </div>
+
+  <!-- Item 6 -->
+  <div style="display:inline-block; text-align:center; width:300px; margin-right:20px;">
+    <img src="images/kontainer.png" alt="Kontainer" style="width:100%; height:auto;"><br>
+    <strong>Kontainer</strong><br>
+    <small>20 - 40 ton</small>
+  </div>
+
+</div>
+
+<!-- Panah kanan -->
+<button onclick="scrollRight()" style="font-size:24px;">&#8594;</button>
+
+<!-- Script panah -->
+<script>
+  function scrollLeft() {
+    document.getElementById('scroll-container').scrollBy({ left: -250, behavior: 'smooth' });
+  }
+  function scrollRight() {
+    document.getElementById('scroll-container').scrollBy({ left: 250, behavior: 'smooth' });
+  }
+</script>
+
+
+</section>
+
+<!-- Manfaat -->
+ <div style="background-color: #a40000; color: white; padding: 40px;">
+  <div style="max-width: 1000px; margin: auto; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start;">
+
+    <!-- Kiri -->
+    <div style="flex: 1; min-width: 300px;">
+      <h2 style="font-weight: bold;">Manfaat Layanan Sewa Truk Jakarta untuk Shipper!</h2>
+      <p>
+        Kami menggunakan teknologi untuk mempermudah dan mengefisienkan trucking logistik di Jakarta, sehingga biaya pengiriman dapat berkurang untuk berbagai industri.
+      </p>
+    </div>
+
+    <!-- Kanan (Accordion) -->
+    <div style="flex: 1; min-width: 300px;">
+      <div style="border-top: 1px solid white; padding: 10px 0;">
+        <div onclick="toggleAccordion('item1')" style="cursor: pointer; display: flex; justify-content: space-between;">
+          <strong>Fleksibel</strong><span id="icon1">−</span>
+        </div>
+        <div id="item1" style="margin-top: 10px;">
+          Sesuaikan jenis dan jumlah armada truk dengan kebutuhan pengiriman Anda.
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid white; padding: 10px 0;">
+        <div onclick="toggleAccordion('item2')" style="cursor: pointer; display: flex; justify-content: space-between;">
+          <strong>Terjangkau</strong><span id="icon2">+</span>
+        </div>
+        <div id="item2" style="margin-top: 10px; display: none;">
+          Kami memberikan harga yang kompetitif dan transparan untuk setiap pengiriman Anda.
+        </div>
+      </div>
+
+      <div style="border-top: 1px solid white; padding: 10px 0;">
+        <div onclick="toggleAccordion('item3')" style="cursor: pointer; display: flex; justify-content: space-between;">
+          <strong>Termonitor Real-time</strong><span id="icon3">+</span>
+        </div>
+        <div id="item3" style="margin-top: 10px; display: none;">
+          Pantau status pengiriman Anda secara langsung dari dashboard kami.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  let lastOpen = 'item1';
+
+  function toggleAccordion(id) {
+    // Tutup sebelumnya
+    if (lastOpen && lastOpen !== id) {
+      document.getElementById(lastOpen).style.display = "none";
+      document.getElementById("icon" + lastOpen.slice(-1)).textContent = "+";
+    }
+
+    const content = document.getElementById(id);
+    const icon = document.getElementById("icon" + id.slice(-1));
+    
+    if (content.style.display === "none") {
+      content.style.display = "block";
+      icon.textContent = "−";
+      lastOpen = id;
+    } else {
+      content.style.display = "none";
+      icon.textContent = "+";
+      lastOpen = null;
+    }
+  }
+</script>
+
+<!-- Jasa-->
+ <section class="py-5" id="sektor">
+  <div class="container text-center">
+    <h2 style="color:#a00">Sektor Industri Yang Kami Layani dengan Jasa Sewa Truk</h2>
+    <img src="images/Sektor.png" alt="sektor" width="100%" height="auto">
+    <img src="images/Industri.png" alt="industri" width="100%" height="auto">
+  </div>
+</section>
+<!-- Kalkulator -->
+<section class="py-5" id="cek">
+  <div class="container">
+    <h3>Cek Estimasi Tarif dan Truk</h3>
+    <div class="row">
+      <div class="col-lg-6">
+        <button onclick="window.location.href='pages/cek-tarif.html'">Cek Tarif</button>
+
+        <!-- Form input frontend seperti sebelumnya -->
+      </div>
+      <div class="col-lg-6">
+        <div id="hasil"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 bg-dark text-white">
+  <div class="container text-center">
+    <p>© 2025 TruckingCargo. Semua Hak Dilindungi.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<script>
+// Script fetch seperti sebelumnya...
+</script>
+
+</body>
+</html>
